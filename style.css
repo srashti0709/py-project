@@ -1,0 +1,28 @@
+:root{--blue:#1e4a7a;--deep:#122b47;--yellow:#ffd343;--page:#eef2f7;--card:#fff;--ink:#17202b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+header{background:var(--blue);color:#fff;padding:48px 24px 40px;border-bottom:8px solid var(--yellow)}
+header h1{margin:0 0 8px;font-size:clamp(2.2rem,7vw,4.5rem);line-height:1.05;font-weight:800}
+header p{margin:0}
+.layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:32px;max-width:1200px;margin:auto;padding:24px}
+nav{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto}
+#search{width:100%;padding:10px 12px;font:inherit;border:2px solid var(--blue);border-radius:6px}
+nav ol{list-style:none;padding:0;margin:12px 0}
+nav a{display:flex;gap:10px;padding:6px 8px;color:var(--deep);text-decoration:none;border-radius:4px;line-height:1.4}
+nav a span{min-width:22px;text-align:right;font-weight:800}
+nav a:hover{background:#dbe5f1}
+nav a.active{background:var(--yellow)}
+article{background:var(--card);padding:28px;margin-bottom:28px;border-radius:10px;scroll-margin-top:16px}
+h2{margin:0 0 12px;font-size:1.6rem;line-height:1.25;color:var(--blue)}
+.num{display:inline-block;background:var(--yellow);color:var(--deep);min-width:1.8em;text-align:center;margin-right:12px;border-radius:4px}
+.question{white-space:pre-line;max-width:75ch}
+.file{background:var(--deep);color:#e8eef6;border-radius:8px;overflow:hidden}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;border-bottom:1px solid #2d4a6d;font:600 .85rem "Source Code Pro",monospace}
+.copy{font:inherit;background:var(--yellow);color:var(--deep);border:0;border-radius:4px;padding:5px 12px;cursor:pointer}
+pre{margin:0;padding:16px;overflow:auto;max-height:460px;font:400 .85rem/1.55 "Source Code Pro",Consolas,monospace}
+.shots{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start}
+.shots img{max-width:100%;height:auto;border-radius:4px;border:1px solid #c5cfdc}
+:focus-visible{outline:3px solid #e07b00;outline-offset:2px}
+@media(max-width:800px){.layout{grid-template-columns:1fr;padding:12px}nav{position:static;max-height:300px}article{padding:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python Assignments | Srashti Shakya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Python assignments</h1>
+<p>Srashti Shakya, final year BCA student, Dezyne École College, Ajmer</p>
+<p>20 programs with code and output, session 2026-27</p>
+</header>
+<div class="layout">
+<nav aria-label="Programs">
+<input type="search" id="search" placeholder="Search programs" aria-label="Search programs">
+<ol>
+<li><a href="#p1"><span>1</span>Electricity bill calculator</a></li>
+<li><a href="#p2"><span>2</span>Single-digit sum of a 5-digit number</a></li>
+<li><a href="#p3"><span>3</span>Number checks menu</a></li>
+<li><a href="#p4"><span>4</span>String operations menu</a></li>
+<li><a href="#p5"><span>5</span>Pattern printing</a></li>
+<li><a href="#p6"><span>6</span>List number pattern</a></li>
+<li><a href="#p7"><span>7</span>Shift zeros to the end</a></li>
+<li><a href="#p8"><span>8</span>Reverse each word</a></li>
+<li><a href="#p9"><span>9</span>Rotate a list by K</a></li>
+<li><a href="#p10"><span>10</span>Sum numbers and count words</a></li>
+<li><a href="#p11"><span>11</span>Regex validators</a></li>
+<li><a href="#p12"><span>12</span>Student marks dictionary</a></li>
+<li><a href="#p13"><span>13</span>List operations</a></li>
+<li><a href="#p14"><span>14</span>String operations</a></li>
+<li><a href="#p15"><span>15</span>Employee file handling</a></li>
+<li><a href="#p16"><span>16</span>State and city file handling</a></li>
+<li><a href="#p17"><span>17</span>Swastik pattern</a></li>
+<li><a href="#p18"><span>18</span>Butterfly pattern</a></li>
+<li><a href="#p19"><span>19</span>Random password generator</a></li>
+<li><a href="#p20"><span>20</span>Binary and hexadecimal converter</a></li>
+</ol>
+<p id="empty" hidden>No program matches. Try another word.</p>
+</nav>
+<main>
+<article id="p1">
+<h2><span class="num">1</span>Electricity bill calculator</h2>
+<p class="question">Write a python program to calculate Electricity Bill. Take customer name and unit
+form user and calculate.
+
+    1.   Unit 1-50 – 4.25 and meter charge 200 Rs.
+    2.   Unit 51 – 150 @5.75 and meter charge 250 Rs.
+    3.   Unit 151 – 250 @7.00 and meter charge 300 Rs.
+    4.   Unit &gt; 250 @8.25 meter charge 400 Rs.
+
+Calculate and print customer name, unit, bill amount, meter amount.</p>
+<div class="file"><div class="bar"><span>question1.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>print(&quot;electricty bill calculator&quot;)
+print(&quot;-&quot; * 40)
+print(&quot;enter details-&quot;)
+c_name= input(&quot;enter name---&quot;)
+u=int(input(&quot;enter units--&quot;))
+print(&quot;-&quot;*40)
+mc=0
+uc1=uc2=uc3=uc4=0
+if u&gt;=0 and u&lt;= 50:
+  uc1=uc
+  mc=200
+if u&gt;= 51 and u&lt;=150:
+    uc1=u
+    mc=200
+elif u&gt;= 51 and u&lt;=150:
+    uc1=u
+    uc2=(u-50)
+    mc=250
+elif u&gt;= 151 and u&lt;=250:
+    uc1=u
+    uc2=100
+    uc3=(u-150)
+    mc=300
+elif u &gt;= 251:
+    uc1 =50
+    uc2 =100
+    uc3 =150
+    uc4 =(u-250)
+    mc =400
+print(&quot;-&quot;*40)
+print(&quot;electricty bill calculator&quot;)
+print(&quot;-&quot; * 40)
+print(f&quot;customer name--(c_name)&quot;)
+print(f&quot;units -- {u} units&quot;)
+print(&quot;-&quot;*40)
+print(f&quot;catergory 1({uc1} @4.25 - rs {uc1*4.25})&quot;)
+print(f&quot;catergory 2({uc2} @5.75 - rs {uc1*5.75})&quot;)
+print(f&quot;catergory 3({uc3} @7.00 - rs {uc1*7.00})&quot;)
+print(f&quot;catergory 4({uc4} @8.25 - rs {uc1*8.25})&quot;)
+print(f&quot;\nMeter charge @ {u} - rs {mc}&quot;)
+print(&quot;-&quot;*40)
+uc=(uc1*4.25)+(uc2*5.75)+(uc3*7.00)+(uc4*8.25)
+print(f&quot;total meter units amount, units @{u} and charge rs.{uc}&quot;)
+print(f&quot;net bill amount-- rs {mc +uc}&quot;)
+print(f&quot;net bill amount-- rs {round(mc +uc)}&quot;)</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/1.png" width="493" height="378" loading="lazy" alt="Output of program 1">
+</div>
+</article>
+<article id="p2">
+<h2><span class="num">2</span>Single-digit sum of a 5-digit number</h2>
+<p class="question">Write a program to take input 5 dight number from user and sum all digits available in
+number unit the sum of digit become one digit. Check input number is 5-digit number or not.</p>
+<div class="file"><div class="bar"><span>question2.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>num = input(&quot;Enter Number&quot;)
+s=0
+if(len(num) == 5 and num.isdigit()):
+  num = int(num)
+  while True:
+    while num &gt; 0:
+      s = s + (num % 10)
+      num = num // 10
+    if s &lt;= 9:
+      break
+    num = s
+    s = 0
+  print(s)
+else:
+  print(&quot;Please Enter only digit&quot;)</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/2.png" width="318" height="62" loading="lazy" alt="Output of program 2">
+</div>
+</article>
+<article id="p3">
+<h2><span class="num">3</span>Number checks menu</h2>
+<p class="question">Write a python program to calculate the following operation using if else and else if
+ladder:
+
+    1.   Check number is prime or not
+    2.   Number is perfect or not
+    3.   Number is Armstrong or not
+    4.   Number is palindrome or not
+
+Perform using menu driven programming.</p>
+<div class="file"><div class="bar"><span>question3.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>import os
+import msvcrt
+def primeNumber():
+  os.system(&quot;cls&quot;)
+  print(&quot;Prime Number Calculator --&quot;)
+  n=int(input(&quot;Enter Your Number--&quot;))
+  c = 0
+  i = 2
+  while(i &lt;= n):
+    if n % i == 0:
+      c = c + 1
+    i = i + 1
+  if c == 1:
+    print(f&quot;\nNumber {n} is Prime Number\n&quot;)
+  else:
+    print(f&quot;\nNumber {n} is Not Prime Number\n&quot;)
+
+def perfectNumber():
+  os.system(&quot;cls&quot;)
+  print(&quot;Perfect Number Calculator --&quot;)
+  n=int(input(&quot;Enter Your Number--&quot;))
+  c = 0
+  i = 1
+  while(i &lt;= (n // 2)):
+    if n % i == 0:
+      c = c + i
+    i = i + 1
+  if c == n:
+    print(f&quot;\nNumber {n} is Perfect\n&quot;)
+  else:
+    print(f&quot;\nNumber {n} is Not Perfect\n&quot;)
+
+def armstrongNumber():
+  os.system(&quot;cls&quot;)
+  print(&quot;Armstrong Number Calculator --&quot;)
+  n=int(input(&quot;Enter Your Number--&quot;))
+  c = 0
+  tmp = n
+  while(n &gt; 0):
+    c = c+((n % 10) ** (len(str(tmp))))
+    n = n // 10
+  if c == tmp:
+    print(f&quot;\nNumber {tmp} is Armstrong Number\n&quot;)
+  else:
+    print(f&quot;\nNumber {tmp} is Not Armstrong Number\n&quot;)
+
+def palindromeNumber():
+  os.system(&quot;cls&quot;)
+  print(&quot;Palindrome Number Calculator --&quot;)
+  n=int(input(&quot;Enter Your Number--&quot;))
+  print(f&quot;\nNumber {n} is Palindrome\n &quot; if str(n) == (str(n)[::-1])else &quot;\nNumber {n} is Not Palindome&quot;)
+
+def MainModule():
+  os.system(&quot;cls&quot;)
+  print(&quot;Number Calculator -- &quot;)
+  print(&quot;1.Prime Number&quot;)
+  print(&quot;2.Perfect Number&quot;)
+  print(&quot;3.Armstrong Number&quot;)
+  print(&quot;4.Palindrome Number&quot;)
+  print(&quot;5.Exit&quot;)
+  print(&quot;Enter Your Choice..&quot;)
+  c = msvcrt.getch().decode()
+  if c == &quot;1&quot;:
+    primeNumber()
+  elif c == &quot;2&quot;:
+    perfectNumber()
+  elif c == &quot;3&quot;:
+    armstrongNumber()
+  elif c == &quot;4&quot;:
+    palindromeNumber()
+  elif c == &quot;5&quot;:
+    pass
+  print(&quot;\nDo You Want to Continue..Press 1 Else Any Key&quot;)
+  c = msvcrt.getch().decode()
+  if(c == &quot;1&quot;):
+    MainModule()
+MainModule()</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/3.png" width="170" height="125" loading="lazy" alt="Output of program 3">
+<img src="images/4.png" width="455" height="140" loading="lazy" alt="Output of program 3">
+<img src="images/5.png" width="403" height="131" loading="lazy" alt="Output of program 3">
+<img src="images/6.png" width="395" height="131" loading="lazy" alt="Output of program 3">
+<img src="images/7.png" width="393" height="133" loading="lazy" alt="Output of program 3">
+</div>
+</article>
+<article id="p4">
+<h2><span class="num">4</span>String operations menu</h2>
+<p class="question">Write a program to take a string from user and perform following operation:
+
+            a. Convert all data into uppercase
+            b. Convert all data into lower case
+            c. Convert first letter into upper case
+            d. Convert first letter of each word into capital letter
+            e. Convert last letter of each word into capital letter
+            f. Convert into toggle case
+            g. Print max and min length
+            h. Find number of words from string using menu driven programming.</p>
+<div class="file"><div class="bar"><span>question4.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>import msvcrt as mv
+import os
+str = &quot;hello my name is Srashti &quot;
+
+def showString(str):
+  os.system(&quot;cls&quot;)
+  print(&quot;Show Original String Module -- \n\n&quot;)
+  print(f&quot;String is -- {str}\n&quot;)
+
+def upperCase(str):
+  os.system(&quot;cls&quot;)
+  print(&quot;\n Convert all data into uppercase&quot;)
+  print(f&quot;\nString is -- {str} \n&quot;)
+  print(&quot;After Conversion into UpperCase --\n&quot;)
+  print(f&quot;String is -- {str.upper()}&quot;)
+
+def lowerCase(str):
+  os.system(&quot;cls&quot;)
+  print(&quot;\n Convert all data into lowercase&quot;)
+  print(f&quot;\nString is -- {str} \n&quot;)
+  print(&quot;After Conversion into lowerCase --\n&quot;)
+  print(f&quot;String is -- {str.lower()}&quot;)
+
+def convertFirstUpper(str):
+  os.system(&quot;cls&quot;)
+  print(&quot;\n Convert First Letter into Uppercase&quot;)
+  print(f&quot;\nString is -- {str} \n&quot;)
+  print(&quot;After Conversion into First Letter Upper --\n&quot;)
+  s = list(str.lower())
+  s[0] = s[0].upper()
+  s = &quot;&quot;.join(s)
+  print(f&quot;String is -- {s}&quot;)
+
+def convertFirstLetterofEachUpper(str):
+  os.system(&quot;cls&quot;)
+  print(&quot;\n Convert First Letter of Each word into Uppercase&quot;)
+  print(f&quot;\nString is -- {str} \n&quot;)
+  print(&quot;After Conversion into First Letter of each word into Upper --\n&quot;)
+  s = list(str)
+  for i in range(len(s)):
+    if i == 0 or s[i-1] == &#x27; &#x27;:
+      s[i] = s[i].upper()
+  s = &quot;&quot;.join(s)
+  print(f&quot;String is -- {s}&quot;)
+
+def convertLastLetterofEachUpper(str):
+  os.system(&quot;cls&quot;)
+  print(&quot;\n Convert Last Letter of Each word into Uppercase&quot;)
+  print(f&quot;\nString is -- {str} \n&quot;)
+  print(&quot;After Conversion into Last Letter of each word into Upper --\n&quot;)
+  s = list(str)
+  for i in range(len(s)):
+    if i == len(s)-1 or s[i+1] == &#x27; &#x27;:
+      s[i] = s[i].upper()
+  s = &quot;&quot;.join(s)
+  print(f&quot;String is -- {s}&quot;)
+
+def convertToggleCase(str):
+  os.system(&quot;cls&quot;)
+  print(&quot;\n Convert into Toggle Case&quot;)
+  print(f&quot;\nString is -- {str} \n&quot;)
+  print(&quot;After Conversion into Toggle Case --\n&quot;)
+  s = list(str)
+  for i in range(len(s)):
+    if ord(s[i]) &gt;= 65 and ord(s[i]) &lt;= 90:
+      s[i] = s[i].lower()
+    else:
+      s[i] = s[i].upper()
+  s = &quot;&quot;.join(s)
+  print(f&quot;String is -- {s}&quot;)
+
+def FindMaxMinLength(str):
+  os.system(&quot;cls&quot;)
+  print(&quot;\n Find Max and Min Length of Words&quot;)
+  print(f&quot;\nString is -- {str} \n&quot;)
+  print(&quot;Print Max and MIN Length of words in string --\n&quot;)
+  s=str.split(&quot; &quot;)
+  mi= mx = len(s[0])
+  for i in s:
+    if len(i) &gt; mx:
+      mx=len(i)
+    if len(i) &lt; mi:
+      mi=len(i)
+  print(f&quot;Max Length is -- {mx}&quot;)
+  print(f&quot;Min Length is -- {mi}&quot;)
+
+def FindNumOfWords(str):
+  os.system(&quot;cls&quot;)
+  print(&quot;\n Find Length of Words&quot;)
+  print(f&quot;\nString is -- {str} \n&quot;)
+  print(&quot;Print Length of words in string --\n&quot;)
+  l = str.count(&quot; &quot;)+ 1
+
+  print(f&quot;Number of words in string is -- {l}&quot;)
+
+def MainModule():
+  os.system(&quot;cls&quot;)
+  print(&quot;-----String Operations-----\n&quot;)
+  print(&quot;s. Show Original&quot;)
+  print(&quot;a. Convert all data into uppercase&quot;)
+  print(&quot;b. Convert all data into lowercase&quot;)
+  print(&quot;c. Convert first letter into upper case&quot;)
+  print(&quot;d. Convert first letter of each word into capital letter&quot;)
+  print(&quot;e. Convert last letter of each word into capital letter&quot;)
+  print(&quot;f. Convert into toggle case&quot;)
+  print(&quot;g. Print max and min length &quot;)
+  print(&quot;h. Find number of words from string &quot;)
+  print(&quot;Choose Any One of Them...&quot;)
+  c = mv.getch().decode().lower()
+
+  if c == &#x27;a&#x27;:
+    upperCase(str)
+  elif c == &#x27;b&#x27;:
+    lowerCase(str)
+  elif c == &#x27;s&#x27;:
+    showString(str)
+  elif c == &#x27;c&#x27;:
+    convertFirstUpper(str)
+  elif c == &#x27;d&#x27;:
+    convertFirstLetterofEachUpper(str)
+  elif c == &#x27;e&#x27;:
+    convertLastLetterofEachUpper(str)
+  elif c == &#x27;f&#x27;:
+    convertToggleCase(str)
+  elif c == &#x27;g&#x27;:
+    FindMaxMinLength(str)
+  elif c == &#x27;h&#x27;:
+    FindNumOfWords(str)
+
+  print(&quot;Do you want to continue.. Press 1 else any key..&quot;)
+  c = mv.getch().decode()
+  if c == &#x27;1&#x27;:
+    MainModule()
+
+MainModule()</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/8.png" width="378" height="155" loading="lazy" alt="Output of program 4">
+</div>
+</article>
+<article id="p5">
+<h2><span class="num">5</span>Pattern printing</h2>
+<p class="question">write a program to print patterns:</p>
+<div class="file"><div class="bar"><span>question5.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>import os
+import msvcrt
+
+def Pattern1(N):
+  os.system(&quot;cls&quot;)
+  X =1
+  print(&quot;Print Pattern 1\n&quot;)
+  for i in range(1,N+1):
+    X = i
+    for j in range(1,N+1):
+      print(f&quot;{X}&quot;,end=&quot; &quot;)
+      X= X+1 if j&lt;(N-i+1) else X-1
+    print()
+def Pattern2(N):
+  os.system(&quot;cls&quot;)
+  print(&quot;Print Pattern 2\n&quot;)
+  for i in range(1,N+1):
+    for j in range(1,i+1):
+      print(f&quot;{j}&quot;,end=&quot; &quot;)
+    print()
+def Pattern3(N):
+  os.system(&quot;cls&quot;)
+  X =1
+  print(&quot;Print Pattern 3\n&quot;)
+  for i in range(1,N+1):
+    print(&quot; &quot;*(N-i),end=&quot;&quot;)
+    for j in range(1,i+1):
+      print(f&quot;{j}&quot;,end=&quot; &quot;)
+    print()
+def Pattern4(N):
+  os.system(&quot;cls&quot;)
+  print(&quot;Print Pattern 4\n&quot;)
+  for i in range(1,N+1):
+    X = 1
+    for j in range(1,N+N):
+      print(f&quot;{X} &quot; if j&lt;=i or j &gt;= (N+N-i) else &quot; &quot;,end=&quot; &quot;)
+      X= X+1 if j&lt;i else X-1 if j&gt;=(N+N-i) else X
+    print()
+def Pattern5(N):
+  X=N
+  os.system(&quot;cls&quot;)
+  print(&quot;Print Pattern 5\n&quot;)
+  for i in range(1,N+N):
+    for j in range(1,X+1):
+      print(f&quot;{j}&quot;,end=&quot; &quot;)
+      X=X-1 if i&lt;N else X+1
+    print()
+def Pattern6(N):
+  os.system(&quot;cls&quot;)
+  print(&quot;Print Pattern 6\n&quot;)
+  X=1
+  S=N-1
+  for i in range(1,N+N):
+    print(&quot; &quot;*S,end=&quot;&quot;)
+    for j in range(1,X+1):
+      print(f&quot;X &quot;,end=&quot;&quot;)
+    X=X+1 if i&lt;N else X-1
+    S=S-1 if i&lt;N else S+1
+    print()
+
+def MainMenu():
+  os.system(&quot;cls&quot;)
+  print(&quot;Pattern Print Aplication&quot;)
+  print(&quot;1. Pattern 1&quot;)
+  print(&quot;2. Pattern 2&quot;)
+  print(&quot;3. Pattern 3&quot;)
+  print(&quot;4. Pattern 4&quot;)
+  print(&quot;5. Pattern 5&quot;)
+  print(&quot;6. Pattern 6&quot;)
+  print(&quot;7. Exit 7&quot;)
+  c= msvcrt.getch().decode()
+  if c==&quot;1&quot;:
+    Pattern1(5)
+  elif c==&quot;2&quot;:
+    Pattern2(5)
+  elif c==&quot;3&quot;:
+    Pattern3(5)
+  elif c==&quot;4&quot;:
+    Pattern1(5)
+  elif c==&quot;5&quot;:
+    Pattern5(5)
+  elif c==&quot;6&quot;:
+    Pattern6(5)
+  elif c==&quot;7&quot;:
+    pass
+  print(&quot;\nDo you want to coontinue.. press1 else any key&quot;)
+  c= msvcrt.getch().decode()
+  if c==&quot;1&quot;:
+    MainMenu()
+MainMenu()</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/9.png" width="123" height="135" loading="lazy" alt="Output of program 5">
+<img src="images/10.png" width="119" height="125" loading="lazy" alt="Output of program 5">
+<img src="images/11.png" width="129" height="131" loading="lazy" alt="Output of program 5">
+<img src="images/12.png" width="119" height="129" loading="lazy" alt="Output of program 5">
+<img src="images/13.png" width="125" height="217" loading="lazy" alt="Output of program 5">
+<img src="images/14.png" width="137" height="219" loading="lazy" alt="Output of program 5">
+
+</div>
+</article>
+<article id="p6">
+<h2><span class="num">6</span>List number pattern</h2>
+<p class="question">Write a python program to take limit in list and print the following patter with their
+column sum.</p>
+<div class="file"><div class="bar"><span>question6.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>l = []
+N = 5
+for i in range(N):
+  l.append(int(input(&quot;Enter Element-- &quot;)))
+o = [0,0,0,0,0]
+m = max(l)
+print(l)
+print(&quot;-&quot;*(len(l)*3))
+for i in range(1,m+1):
+  d = 0
+
+  for j in range(0,len(l)):
+    print(str(i)+&quot; &quot; if i &lt;= l[j] else &quot; &quot;, end=&quot;&quot;)
+    o[j] = o[j] + i if i&lt;= l[j] else o[j]
+  print()
+print(&quot;-&quot;*(len(l)*3))
+print(o)</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/15.png" width="351" height="277" loading="lazy" alt="Output of program 6">
+</div>
+</article>
+<article id="p7">
+<h2><span class="num">7</span>Shift zeros to the end</h2>
+<p class="question">Write a program to enter 10 elements in list (negative, positive and zeros) and shift
+all zeros at the end of the list. Don’t use any predefine function available in list.</p>
+<div class="file"><div class="bar"><span>question7.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>l=[1,5,0,4,5,0,-1,0,7,-1]
+print(&quot;Original List Elements -- \n&quot;)
+print(l)
+for i in range(0,len(l)):
+  if l[i] == 0:
+    t=l[i]
+    for j in range(i,len(l)-1):
+      l[j]=l[j+1]
+    l[len(l)-1]=t
+print(&quot;\nAfter Shifting Zeros to End , Elements are -- \n&quot;)
+print(l)</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/16.png" width="477" height="135" loading="lazy" alt="Output of program 7">
+</div>
+</article>
+<article id="p8">
+<h2><span class="num">8</span>Reverse each word</h2>
+<p class="question">WAP to enter multiword string from user and reverse all words available in string
+on their position. Perform the following With predefine function Without pre define function.</p>
+<div class="file"><div class="bar"><span>question8.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>s=&quot;Hello My Name Is Lakshita&quot;
+print(&quot;Original String -- \n&quot;)
+print(s)
+print(&quot;\nReverse All Words Available in their Position With Pre-define Functions - \n&quot;)
+t=s.split(&quot; &quot;)
+s2=[]
+for i in t:
+  s1=list(i)
+  s1=reversed(s1)
+  s2.append(&quot;&quot;.join(s1))
+revString = &quot; &quot;.join(s2)
+print(f&quot;\nString is -- {revString}\n&quot;)
+print(&quot;\nReverse All Words Available in their Position Without Pre-define Functions - \n&quot;)
+t=s.split(&quot; &quot;)
+s2=[]
+for i in range(len(t)):
+  t[i] = t[i][::-1]
+revString = &quot; &quot;.join(t)
+print(f&quot;\nString is -- {revString}\n&quot;)</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/17.png" width="639" height="197" loading="lazy" alt="Output of program 8">
+</div>
+</article>
+<article id="p9">
+<h2><span class="num">9</span>Rotate a list by K</h2>
+<p class="question">Write a program to take n number of elements in a list and a K number from
+user. And reverse all elements in K sequence. Don’t use temporary and secondary list
+variable. ([1,2,3,4,5,6,7,8,9,10], K = 4 – output – [5,6,7,8,9,10,1,2,3,4])</p>
+<div class="file"><div class="bar"><span>question9.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>l = []
+k = int(input(&quot;Enter value of K - &quot;))
+N = 10
+for i in range(N):
+  l.append(int(input(&quot;Enter Element-- &quot;)))
+print(&quot;original list &quot;)
+print(l)
+k = 4
+for i in range (1,k+1):
+  t = l[0]
+  for j in range(0,len(l)-1):
+    l[j] = l[j+1]
+  l[len(l)-1]=t
+
+print(&quot;after reverse&quot;)
+print(l)</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/18.png" width="437" height="370" loading="lazy" alt="Output of program 9">
+</div>
+</article>
+<article id="p10">
+<h2><span class="num">10</span>Sum numbers and count words</h2>
+<p class="question">Write a python program to take a string which has numbers and alphabets both.
+Calculate sum of all numbers and count all the words available in the string. For ex: (a
+classroom has 20 tables, 25 chairs, 2 blackboard ,3 duster. sum is – 50, count – 7).</p>
+<div class="file"><div class="bar"><span>question10.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>s=&quot;a classroom has 20 tables, 25 chairs, 2 blackboard, 3 duster&quot;
+t=s.split(&quot; &quot;)
+sumN = 0
+countWords = 0
+for i in t:
+  if i.isdigit() == True:
+    sumN=sumN+int(i)
+  else:
+    countWords=countWords+1
+print(f&quot;String is -- {s}&quot;)
+print(&quot;Sum and Count Number and Words in String&quot;)
+print(f&quot;Sum of Numbers -- {sumN}&quot;)
+print(f&quot;Count Words -- {countWords}&quot;)</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/19.png" width="655" height="175" loading="lazy" alt="Output of program 10">
+</div>
+</article>
+<article id="p11">
+<h2><span class="num">11</span>Regex validators</h2>
+<p class="question">WAP to input a email, password and mobile number and validate using regex
+in python:
+
+1. Validate perfect email or not
+2. Validate mobile no is 10 digits with country code or not
+3. Validate password which has min 8 length, one uppercase, one lowercase, one digit
+   and one symbol and minimum 8 length.</p>
+<div class="file"><div class="bar"><span>question11.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>import msvcrt as mv
+import os
+import re
+
+def emailValidator():
+      os.system(&quot;cls&quot;)
+      print (&quot;Reges Email Validator Module..&quot;)
+      data = input(&quot;Email Mail ID to check :&quot;)
+      if re.match(r&quot;\w+@+\w+\.+\w+&quot;,data):
+        print(f&quot;email {data} is valid email id&quot;)
+      else:
+        print(f&quot;email {data} is not valid email id&quot;)
+
+def mobileNumberValidator():
+      os.system(&quot;cls&quot;)
+      print (&quot;Regex Mobile Number Validation Module..&quot;)
+      data = input(&quot;Enter mobile number with country code to check :&quot;)
+      if re.match(r&quot;^\+[1-9]+\-\d{10}$&quot;,data):
+        print(f&quot;Phone Number {data} is valid phone number&quot;)
+      else:
+        print(f&quot;Phone Number {data} is not valid phone number&quot;)
+
+def perfectPasswordValidator():
+      os.system(&quot;cls&quot;)
+      print (&quot;Regex Perfect Password Validation Module..&quot;)
+      data = input(&quot;Enter Password to check :&quot;)
+      if re.match(r&quot;^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[@#$%&amp;_])[a-zA-Z0-9@#$%&amp;_]{8,}$&quot;,data):
+        print(f&quot;Password {data} is valid password&quot;)
+      else:
+        print(f&quot;Password {data} is not valid password&quot;)
+
+def MainModule():
+      os.system(&quot;cls&quot;)
+      print (&quot;Regex Expression Checker Module..&quot;)
+      print(&quot;1. Email Vailidator&quot;)
+      print(&quot;2. Phone Number with Country Code Vailidator&quot;)
+      print(&quot;3. Password Vailidator&quot;)
+      print(&quot;4. Exit&quot;)
+      c = mv.getch().decode().lower()
+      if c == &#x27;1&#x27;:
+        emailValidator()
+      elif c == &#x27;2&#x27;:
+        mobileNumberValidator()
+      elif c == &#x27;3&#x27;:
+        perfectPasswordValidator()
+      elif c == &#x27;4&#x27;:
+        pass
+      print(&quot;Do You Want To Continue? Press 1 else any key&quot;)
+      c = mv.getch().decode().lower()
+      if c == &#x27;1&#x27;:
+        MainModule()
+MainModule()</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/20.png" width="465" height="117" loading="lazy" alt="Output of program 11">
+<img src="images/21.png" width="507" height="117" loading="lazy" alt="Output of program 11">
+
+</div>
+</article>
+<article id="p12">
+<h2><span class="num">12</span>Student marks dictionary</h2>
+<p class="question">Make a Dictionary of stud detail field(id name class &amp; 4 subjects marks). Enter
+atleast 5 records. Show all the details with total marks, percentage and division…. Show all
+details of student Show all details with percentage, total and division Show individual student
+details Show class wise student details.</p>
+<div class="file"><div class="bar"><span>question12.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>import os
+import msvcrt as mv
+stud_detail = {
+  1:{&quot;ID&quot;:101 , &quot;name&quot;:&quot;Rashi&quot; ,&quot;class&quot;:&quot;BCA&quot;,&quot;PY&quot;:75 ,&quot;CG&quot;:90 ,&quot;AI&quot;:67 ,&quot;IOT&quot;:89},
+  2:{&quot;ID&quot;:102 , &quot;name&quot;:&quot;Radhika &quot; ,&quot;class&quot;:&quot;BCA&quot;,&quot;PY&quot;:75 ,&quot;CG&quot;:90 ,&quot;AI&quot;:67 ,&quot;IOT&quot;:89},
+  3:{&quot;ID&quot;:103 , &quot;name&quot;:&quot;Srashti&quot; ,&quot;class&quot;:&quot;BBA&quot;,&quot;PY&quot;:35 ,&quot;CG&quot;:40 ,&quot;AI&quot;:77 ,&quot;IOT&quot;:49},
+  4:{&quot;ID&quot;:104 , &quot;name&quot;:&quot;Lakshita&quot; ,&quot;class&quot;:&quot;BCA&quot;,&quot;PY&quot;:65 ,&quot;CG&quot;:90 ,&quot;AI&quot;:87 ,&quot;IOT&quot;:89},
+  5:{&quot;ID&quot;:105 , &quot;name&quot;:&quot;Tanvi&quot; ,&quot;class&quot;:&quot;BBA&quot;,&quot;PY&quot;:75 ,&quot;CG&quot;:30 ,&quot;AI&quot;:67 ,&quot;IOT&quot;:79},
+  6:{&quot;ID&quot;:106 , &quot;name&quot;:&quot;Khyati&quot; ,&quot;class&quot;:&quot;BCA&quot;,&quot;PY&quot;:85 ,&quot;CG&quot;:90 ,&quot;AI&quot;:37 ,&quot;IOT&quot;:69},
+  7:{&quot;ID&quot;:107 , &quot;name&quot;:&quot;Dhruvi&quot; ,&quot;class&quot;:&quot;BCA&quot;,&quot;PY&quot;:85 ,&quot;CG&quot;:60 ,&quot;AI&quot;:67 ,&quot;IOT&quot;:49},
+  8:{&quot;ID&quot;:108 , &quot;name&quot;:&quot;Harshita&quot; ,&quot;class&quot;:&quot;BBA&quot;,&quot;PY&quot;:75 ,&quot;CG&quot;:90 ,&quot;AI&quot;:67 ,&quot;IOT&quot;:89},
+  9:{&quot;ID&quot;:109 , &quot;name&quot;:&quot;Diya&quot; ,&quot;class&quot;:&quot;BCA&quot;,&quot;PY&quot;:75 ,&quot;CG&quot;:90 ,&quot;AI&quot;:67 ,&quot;IOT&quot;:89},
+  10:{&quot;ID&quot;:110 , &quot;name&quot;:&quot;Madhavi&quot; ,&quot;class&quot;:&quot;BCA&quot;,&quot;PY&quot;:75 ,&quot;CG&quot;:90 ,&quot;AI&quot;:67 ,&quot;IOT&quot;:89},
+  11:{&quot;ID&quot;:111 , &quot;name&quot;:&quot;Dakshi&quot; ,&quot;class&quot;:&quot;BCA&quot;,&quot;PY&quot;:75 ,&quot;CG&quot;:90 ,&quot;AI&quot;:67 ,&quot;IOT&quot;:89},
+}
+
+def showDetails(stud_detail):
+  print(f&quot;Show Student Details Module &quot;)
+  print(&quot;-&quot;*40)
+  for i in stud_detail:
+    print(f&quot;{stud_detail[i][&#x27;ID&#x27;]} {stud_detail[i][&#x27;name&#x27;]} {stud_detail[i][&#x27;class&#x27;]} {stud_detail[i][&#x27;PY&#x27;]} {stud_detail[i][&#x27;CG&#x27;]} {stud_detail[i][&#x27;AI&#x27;]} {stud_detail[i][&#x27;IOT&#x27;]}&quot;)
+    print(&quot;-&quot;*40)
+def showDetailswithMore(stud_detail):
+  print(f&quot;Show Student Details Module&quot;)
+  print(&quot;-&quot;*40)
+  TOT = PER = 0
+  for i in stud_detail:
+    TOT = stud_detail[i][&#x27;PY&#x27;] + stud_detail[i][&#x27;AI&#x27;] + stud_detail[i][&#x27;CG&#x27;] + stud_detail[i][&#x27;IOT&#x27;]
+    PER = TOT/400*100
+    DIV = &quot;First&quot; if PER&gt;=60 else &quot;Second&quot; if PER&gt;=48 else &quot;Third&quot; if PER&gt;=36 else &quot;Fail&quot;
+    print(f&quot;{stud_detail[i][&#x27;ID&#x27;]} {stud_detail[i][&#x27;name&#x27;]} {stud_detail[i][&#x27;class&#x27;]} {stud_detail[i][&#x27;PY&#x27;]} {stud_detail[i][&#x27;CG&#x27;]} {stud_detail[i][&#x27;AI&#x27;]} {stud_detail[i][&#x27;IOT&#x27;]} {TOT} {PER}% {DIV} &quot;)
+    print(&quot;-&quot;*40)
+
+def showIndividual(stud_detail):
+  print(f&quot;Show Individual Student Details Module&quot;)
+  var = input(&quot;Enter student Id for print detail --&quot;)
+  found = False
+  print(&quot;-&quot;*40)
+  TOT = PER =0
+  for i in stud_detail:
+    if stud_detail[i][&#x27;ID&#x27;] == int(var):
+      TOT = stud_detail[i][&#x27;PY&#x27;] + stud_detail[i][&#x27;AI&#x27;] + stud_detail[i][&#x27;CG&#x27;] + stud_detail[i][&#x27;IOT&#x27;]
+      PER = TOT/400*100
+      DIV = &quot;First&quot; if PER&gt;=60 else &quot;Second&quot; if PER&gt;=48 else &quot;Third&quot; if PER&gt;=36 else &quot;Fail&quot;
+      print(f&quot;{stud_detail[i][&#x27;ID&#x27;]} {stud_detail[i][&#x27;name&#x27;]} {stud_detail[i][&#x27;class&#x27;]} {stud_detail[i][&#x27;PY&#x27;]} {stud_detail[i][&#x27;CG&#x27;]} {stud_detail[i][&#x27;AI&#x27;]} {stud_detail[i][&#x27;IOT&#x27;]} {TOT} {PER}% {DIV} &quot;)
+      found= True
+  if found == False:
+    print(&quot;\nData Not Found\n&quot;)
+
+def ShowClassWise(stud_detail):
+  print(f&quot;Show Class Wise Student Details Module&quot;)
+  var = input(&quot;Enter student Class for print detail --&quot;)
+  found = False
+  print(&quot;-&quot;*40)
+  TOT = PER =0
+  for i in stud_detail:
+    if stud_detail[i][&#x27;class&#x27;] == var:
+      TOT = stud_detail[i][&#x27;PY&#x27;] + stud_detail[i][&#x27;AI&#x27;] + stud_detail[i][&#x27;CG&#x27;] + stud_detail[i][&#x27;IOT&#x27;]
+      PER = TOT/400*100
+      DIV = &quot;First&quot; if PER&gt;=60 else &quot;Second&quot; if PER&gt;=48 else &quot;Third&quot; if PER&gt;=36 else &quot;Fail&quot;
+      print(f&quot;{stud_detail[i][&#x27;ID&#x27;]} {stud_detail[i][&#x27;name&#x27;]} {stud_detail[i][&#x27;class&#x27;]} {stud_detail[i][&#x27;PY&#x27;]} {stud_detail[i][&#x27;CG&#x27;]} {stud_detail[i][&#x27;AI&#x27;]} {stud_detail[i][&#x27;IOT&#x27;]} {TOT} {PER}% {DIV} &quot;)
+      found= True
+  if found == False:
+    print(&quot;\nData Not Found\n&quot;)
+
+def MainModulue():
+  os.system(&quot;cls&quot;)
+
+  print(&quot;\n&quot;)
+  print(&quot;- &quot;*10,end=&quot;&quot;)
+  print(&quot;Student Details Assignment&quot;,end=&quot;&quot;)
+  print(&quot; -&quot;*10+&quot;\n\n&quot;,end=&quot;&quot;)
+  print(&quot;Dictionary Operations -- \n&quot;)
+  print(&quot;1.Show All Student Details&quot;)
+  print(&quot;2.Show Student Details with percentage , total and division&quot;)
+  print(&quot;3.Show Individual Student Details &quot;)
+  print(&quot;4.Show Class Wise Student Details&quot;)
+  c=mv.getch().decode()
+  if c==&#x27;1&#x27;:
+    showDetails(stud_detail)
+  elif c==&#x27;2&#x27;:
+    showDetailswithMore(stud_detail)
+  elif c==&#x27;3&#x27;:
+    showIndividual(stud_detail)
+  elif c==&#x27;4&#x27;:
+    ShowClassWise(stud_detail)
+  print(&quot;do you want to continue..... press 1 else any key.....&quot;)
+  c=mv.getch().decode()
+MainModulue()</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/22.png" width="955" height="641" loading="lazy" alt="Output of program 12">
+</div>
+</article>
+<article id="p13">
+<h2><span class="num">13</span>List operations</h2>
+<p class="question">WAP to take at least 10 elements from user and perform the following:
+Find duplicate elements
+Find all missing elements
+Sort list in ascending and descending order
+Rotate list by k position</p>
+<div class="file"><div class="bar"><span>question13.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>import msvcrt as mv
+import os
+def findDuplicate():
+  l=[7,2,10,4,5,4,1,8,3,2]
+  t=l
+  os.system(&quot;cls&quot;)
+  print(f&quot;Find Duplicate Element -- \n&quot;)
+  print(f&quot;Original List Element -- {l} \n&quot;)
+  cDup=0
+  t1=[]
+  print(&quot;Duplicate Elements are -- &quot;, end=&quot;&quot;)
+  for i in l:
+    if l.count(i) !=1 and t1.count(i)==0:
+      print(i, end =&quot; &quot;)
+      t1.append(i)
+def findMissingElements():
+  l=[1,2,4,5,7,9,10,11,12,14,15]
+  t=l
+  os.system(&quot;cls&quot;)
+  print(f&quot;Find Missing Element -- \n&quot;)
+  print(f&quot;Original List Element -- {l} \n&quot;)
+  l=list(set(sorted(l)))
+  print(f&quot;Original List Elements After Fliterning -- {l}\n&quot;)
+  t1=l[0]
+  i=0
+  out=[]
+  while(i&lt;len(l)):
+    if l[i]!=t1:
+      out.append(t1)
+      i=i-1
+    t1=t1+1
+    i=i+1
+  print(f&quot;Missing Numbers in List are -- {out}\n&quot;)
+def ShowAscDesc():
+  l=[7,2,10,4,5,4,1,8,3,2]
+  t=l
+  os.system(&quot;cls&quot;)
+  print(f&quot;Find List Element in Ascending And Descending Order -- \n&quot;)
+  print(f&quot;Original List Element -- {l} \n&quot;)
+  l=list(sorted(l))
+  print(f&quot;List Elements in Ascending Order -- {l}\n&quot;)
+  l=l[::-1]
+  print(f&quot;List Elements in Descending Order -- {l}\n&quot;)
+def rotateListByK():
+  l=[1,2,3,4,5,6,7,8,9,10]
+  K=3
+  os.system(&quot;cls&quot;)
+  print(f&quot;Rotate List By K Position -- \n&quot;)
+  print(f&quot;Original List Element -- {l} \n&quot;)
+  print(f&quot;Value of K -- {K}\n&quot;)
+  for i in range(1,K+1):
+    t1=l[0]
+    l.pop(0)
+    l.append(t1)
+  print(f&quot;After Rotation List Elements are -- {l}\n&quot;)
+def MainModule():
+  os.system(&quot;cls&quot;)
+  print(&quot;-----List Operations-----\n&quot;)
+  print(&quot;a. Find Duplicate Elements&quot;)
+  print(&quot;b. Find All Missing Elements&quot;)
+  print(&quot;c. Sort List In Ascending And Descending Order&quot;)
+  print(&quot;d. Rotate List By K Position&quot;)
+  c = mv.getch().decode().lower()
+  if c == &#x27;a&#x27;:
+    findDuplicate()
+  elif c == &#x27;b&#x27;:
+    findMissingElements()
+  elif c == &#x27;c&#x27;:
+    ShowAscDesc()
+  elif c == &#x27;d&#x27;:
+    rotateListByK()
+  print(f&quot;\nDo you want to continue.. Press 1 else any key..&quot;)
+  c = mv.getch().decode()
+  if c == &#x27;1&#x27;:
+    MainModule()
+MainModule()</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/23.png" width="529" height="127" loading="lazy" alt="Output of program 13">
+</div>
+</article>
+<article id="p14">
+<h2><span class="num">14</span>String operations</h2>
+<p class="question">Write a python program to enter a string and perform the following operations -
+
+              a. Find alphabetic position of each letter available in string
+              b. Print as-trick sign in front of each character.
+              c. Print sum of each character alphabetic position.
+              d. Count all vowels available in string</p>
+<div class="file"><div class="bar"><span>question14.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>import msvcrt as mv
+import os
+
+def findCharacterPosition():
+  s= input(&quot;Enter Your Name -- &quot;)
+  t = s.upper()
+  j = 0
+  dis =[]
+  for i in t:
+    if(ord(i) &gt;=65 and ord(i)&lt;=90):
+      print(f&quot;{s[j]} --- {ord(i)-64}&quot;)
+    else:
+      disp.append(i)
+    j = j + 1
+
+  print(f&quot;\n\nDiscard Letters of the string are -- {dis}&quot;)
+
+def printastrickOnCharacterPosition():
+  s= input(&quot;Enter Your Name -- &quot;)
+  t = s.upper()
+  j = 0
+  dis =[]
+  for i in t:
+    if(ord(i) &gt;=65 and ord(i)&lt;=90):
+      print(f&quot;{s[j]} --- {ord(i)-64:^3} --&gt; {&#x27;&#x27;*(ord(i)-65)}*&quot;)
+    else:
+      disp.append(i)
+    j = j + 1
+
+def sumOfCharacterPosition():
+  s= input(&quot;Enter Your Name -- &quot;)
+  t = s.upper()
+  j = 0
+  sum = 0
+  dis =[]
+  for i in t:
+    if(ord(i) &gt;=65 and ord(i)&lt;=90):
+      print(f&quot;{s[j]} --- {ord(i)-64:^3}&quot;)
+      sum += (ord(i)-64)
+    else:
+      disp.append(i)
+    j = j + 1
+
+  print(f&quot;\n\nSum of Each Letter Alphabatic Position are -- {sum}&quot;)
+
+def countVowels():
+
+  s= input(&quot;Enter Your Name -- &quot;)
+  t = s.upper()
+  print(f&quot;String is -- {s}\n&quot;)
+  vow = [&#x27;A&#x27;,&#x27;E&#x27;,&#x27;I&#x27;,&#x27;O&#x27;,&#x27;U&#x27;]
+  for i in vow:
+     print(f&quot;{i} --&gt; {t.count(i)}&quot;)
+
+def MainModule():
+  os.system(&quot;cls&quot;)
+  print(&quot;Perform String Operation -- &quot;)
+  print(&quot;1.Alphabetic Position&quot;)
+  print(&quot;2.As-trick sign of character&quot;)
+  print(&quot;3.Sum of each character&quot;)
+  print(&quot;4.Count all vowels&quot;)
+  print(&quot;5.Exit&quot;)
+  print(&quot;Enter Your Choice..&quot;)
+  c = mv.getch().decode()
+  if c == &quot;1&quot;:
+    findCharacterPosition()
+  elif c == &quot;2&quot;:
+    printastrickOnCharacterPosition()
+  elif c == &quot;3&quot;:
+    sumOfCharacterPosition()
+  elif c == &quot;4&quot;:
+    countVowels()
+  elif c == &quot;5&quot;:
+    pass
+  print(&quot;\nDo You Want to Continue..Press 1 Else Any Key&quot;)
+  c = mv.getch().decode()
+  if(c == &quot;1&quot;):
+    MainModule()
+
+MainModule()</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/24.png" width="471" height="343" loading="lazy" alt="Output of program 14">
+</div>
+</article>
+<article id="p15">
+<h2><span class="num">15</span>Employee file handling</h2>
+<p class="question">Write a python program to perform file handling operations on Employee
+information system where operations are adding employee, show employee, search
+employee. make a excel file for this and perform the following operations.</p>
+<div class="file"><div class="bar"><span>question15.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>import msvcrt as mv
+import os
+import sys
+FILENAME = &quot;Student.xls&quot;
+
+def insertModule():
+  os.system(&quot;cls&quot;)
+  print(f&quot;Insert Module Called .. \n&quot;)
+  sid = input(&quot;Student ID -- &quot;)
+  sname = input(&quot;Student Name -- &quot;)
+  sclas = input(&quot;Student Class -- &quot;)
+  scity = input(&quot;Student City -- &quot;)
+  semail = input(&quot;Student Email -- &quot;)
+  fp = open(FILENAME, &quot;a+&quot;)
+  st = sid + &quot;\t&quot; + sname + &quot;\t&quot; + sclas + &quot;\t&quot; + scity + &quot;\t&quot; + semail + &quot;\n&quot;
+  fp.write(st)
+  print(&quot;Data Insert Successfully&quot;)
+  fp.close()
+
+def readModule():
+  os.system(&quot;cls&quot;)
+  print(f&quot;Reading Module Called .. \n&quot;)
+  if os.path.exists(FILENAME) == False:
+    print(f&quot;\nNo File Exists\n&quot;)
+    return
+  fp = open(FILENAME , &quot;r&quot;)
+  print(&quot;-&quot;*100)
+  print(f&quot;{&#x27;Student ID&#x27;:^10} {&#x27;Student Name&#x27;:&lt;25} {&#x27;Class&#x27;:^15} {&#x27;City&#x27;:^20} {&#x27;Email&#x27;:^20}&quot;)
+  print(&quot;-&quot;*100)
+  for i in fp:
+    i = i.split(&quot;\t&quot;)
+    i[4] = str(i[4]).split(&quot;\n&quot;)[0]
+    print(f&quot;{i[0]:^10} {i[1]:&lt;25} {i[2]:^15} {i[3]:^20} {i[4]:&lt;20}&quot;)
+    print(&quot;-&quot;*100)
+  fp.close()
+
+def searchModule():
+  os.system(&quot;cls&quot;)
+  print(f&quot;Search Module Called .. \n&quot;)
+  if os.path.exists(FILENAME) == False:
+    print(f&quot;\nNo File Exists\n&quot;)
+    return
+  data = input(&quot;Enter Student for search -- &quot;)
+  fp = open(FILENAME , &quot;r&quot;)
+  print(&quot;-&quot;*100)
+  print(f&quot;{&#x27;Student ID&#x27;:^10} {&#x27;Student Name&#x27;:&lt;25} {&#x27;Class&#x27;:^15} {&#x27;City&#x27;:^20} {&#x27;Email&#x27;:^20}&quot;)
+  print(&quot;-&quot;*100)
+  fs = False
+  for i in fp:
+    i = i.split(&quot;\t&quot;)
+    i[4] = str(i[4]).split(&quot;\n&quot;)[0]
+    if i[0] == data:
+      print(f&quot;{i[0]:^10} {i[1]:&lt;25} {i[2]:^15} {i[3]:^20} {i[4]:&lt;20}&quot;)
+      print(&quot;-&quot;*100)
+      fs = True
+      print(&quot;Found Data Successfully&quot;)
+  fp.close()
+  if fs == False:
+    print(f&quot;\nNo Data Found&quot;)
+
+def MainModule():
+  os.system(&quot;cls&quot;)
+  print(f&quot;CURD Operation Using File Handling&quot;)
+  print(f&quot;1. Insert Operation&quot;)
+  print(f&quot;2. Show Operation&quot;)
+  print(f&quot;3. Search Operation&quot;)
+  print(f&quot;4. Exit&quot;)
+  c = mv.getch().decode().lower()
+  if c == &#x27;1&#x27;:
+    insertModule()
+  elif c == &#x27;2&#x27;:
+    readModule()
+  elif c == &#x27;3&#x27;:
+    searchModule()
+  elif c == &#x27;4&#x27;:
+    pass
+
+  print(f&quot;\nDo you want to continue.. Press 1 else any key..&quot;)
+  c = mv.getch().decode()
+  if c == &#x27;1&#x27;:
+    MainModule()
+MainModule()</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/25.png" width="823" height="221" loading="lazy" alt="Output of program 15">
+</div>
+</article>
+<article id="p16">
+<h2><span class="num">16</span>State and city file handling</h2>
+<p class="question">Write a python program to perform the following file handling operations on State,
+City and Pin Code data.
+
+            a. Add State City and Pin Code Data
+            b. Show State City and Pin Code Data
+            c. Show Distinct State Names
+            d. Data Search By Pin Code
+            e. Data Search By City</p>
+<div class="file"><div class="bar"><span>question16.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>import msvcrt as mv
+import os
+FileName=&quot;SCP.xls&quot;
+
+def addData():
+  os.system(&quot;cls&quot;)
+  print(f&quot;Add record Module\n&quot;)
+  st=input(&quot;Enter State name..&quot;)
+  ct=input(&quot;Enter city name..&quot;)
+  pc=input(&quot;Enter Pincode..&quot;)
+  fp=open(FileName,&quot;a+&quot;)
+  data= st +&quot;\t&quot;+ ct+ &quot;\t&quot;+pc+&quot;\n&quot;
+  fp.write(data)
+  print(&quot;Data succesfully insert....&quot;)
+  fp.close()
+
+def showData():
+  os.system(&quot;cls&quot;)
+  print(f&quot;Show record...\n&quot;)
+  fp=open(FileName,&quot;r+&quot;)
+  print(f&quot;{&#x27;State&#x27;:&lt;30}{&#x27;City&#x27;:&lt;30}{&#x27;Pincode&#x27;:&lt;15} &quot;)
+  print(f&quot;{&#x27;-&#x27;*40}&quot;)
+  for i in fp:
+    i = i.split(&quot;\t&quot;)
+    i[2]=i[2].split(&quot;\n&quot;)
+    print(f&quot;{i[0]:&lt;30}{i[1]:&lt;30}{i[2][0]:&lt;15} &quot;)
+  fp.close()
+
+def showDistintSate():
+  os.system(&quot;cls&quot;)
+  print(f&quot;Show record...\n&quot;)
+  fp=open(FileName,&quot;r+&quot;)
+  print(f&quot;{&#x27;State&#x27;:&lt;15} &quot;)
+  print(f&quot;{&#x27;-&#x27;*15}&quot;)
+  t=list()
+  for i in fp:
+    i = i.split(&quot;\t&quot;)
+    if t.count(i[0]):
+      continue
+    t.append(i[0])
+  for i in t:
+    print(i)
+  fp.close()
+
+def searchDataByPinCode():
+  os.system(&quot;cls&quot;)
+  print(f&quot;Seacrh Data by Pincode..\n&quot;)
+  pc=input(&quot;input Pincode for seacrh record---&quot;)
+  fp=open(FileName,&quot;r+&quot;)
+  print(f&quot;{&#x27;State&#x27;:&lt;30}{&#x27;City&#x27;:&lt;30}{&#x27;Pincode&#x27;:&lt;15} &quot;)
+  print(f&quot;{&#x27;-&#x27;*45}&quot;)
+  c= False
+  for i in fp:
+    i = i.split(&quot;\t&quot;)
+    i[2]=i[2].split(&quot;\n&quot;)
+    if(i[2][0] == pc):
+      print(f&quot;{i[0]:&lt;30}{i[1]:&lt;30}{i[2][0]:&lt;15} &quot;)
+      c= True
+      break
+  fp.close()
+  if c== False:
+    print(&quot;\nNo record Found\n&quot;)
+
+def searchDataByCity():
+  os.system(&quot;cls&quot;)
+  print(f&quot;Seacrh Data by City..\n&quot;)
+  pc=input(&quot;input City for seacrh record---&quot;)
+  fp=open(FileName,&quot;r+&quot;)
+  print(f&quot;{&#x27;State&#x27;:&lt;30}{&#x27;City&#x27;:&lt;30}{&#x27;Pincode&#x27;:&lt;15} &quot;)
+  print(f&quot;{&#x27;-&#x27;*45}&quot;)
+  c = False
+  for i in fp:
+    i = i.split(&quot;\t&quot;)
+    i[2]=i[2].split(&quot;\n&quot;)
+    if(i[1] == pc):
+      print(f&quot;{i[0]:&lt;30}{i[1]:&lt;30}{i[2][0]:&lt;15} &quot;)
+      c = True
+      break
+  fp.close()
+  if c == False:
+    print(&quot;\nNo record Found\n&quot;)
+
+def MainModule():
+  os.system(&quot;cls&quot;)
+  print(&quot;State, city and Pincode Process Module&quot;)
+  print(&quot;1. Add State City and Pin Code Data&quot;)
+  print(&quot;2. Show State City and Pin Code Data&quot;)
+  print(&quot;3. Show Distinct State Names&quot;)
+  print(&quot;4. Data Search By Pin Code&quot;)
+  print(&quot;5. Data Search By City&quot;)
+  print(&quot;6. Exit&quot;)
+  print(&quot;Choose any of them -- &quot;)
+  c = mv.getch().decode().lower()
+  if c == &#x27;1&#x27;:
+    addData()
+  if c == &#x27;2&#x27;:
+    showData()
+  if c == &#x27;3&#x27;:
+    showDistintSate()
+  if c == &#x27;4&#x27;:
+    searchDataByPinCode()
+  if c == &#x27;5&#x27;:
+    searchDataByCity()
+  if c == &#x27;6&#x27;:
+    pass
+
+  print(&quot;\nDo you want to continue.. Press 1 else any key..&quot;)
+  c = mv.getch().decode()
+  if c == &#x27;1&#x27;:
+    MainModule()
+
+MainModule()</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/26.png" width="429" height="167" loading="lazy" alt="Output of program 16">
+<img src="images/27.png" width="577" height="139" loading="lazy" alt="Output of program 16">
+</div>
+</article>
+<article id="p17">
+<h2><span class="num">17</span>Swastik pattern</h2>
+<p class="question">WAP to draw Swastik Pattern</p>
+<div class="file"><div class="bar"><span>question17.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>N = 7
+print(&quot;\n\n\nSwastik Pattern\n\n&quot;)
+for i in range(1,N+N):
+  for j in range(1,N+N):
+    print(f&quot;X&quot; if (i==N or j==N or (i==1 and j&gt;=N)or (i==N+N-1 and j&lt;=N) or (j==1 and i&lt;=N) or (j==N+N-1
+and i&gt;=N )or ((i==((N//2)+1) or i==((N//2)+N)) and (j==((N//2)+1) or j==((N//2) +N)))) else&quot; &quot;, end=&quot; &quot;)
+  print(&quot;&quot;)</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/28.png" width="249" height="274" loading="lazy" alt="Output of program 17">
+</div>
+</article>
+<article id="p18">
+<h2><span class="num">18</span>Butterfly pattern</h2>
+<p class="question">Write a program to take a limit from user and print butterfly pattern.</p>
+<div class="file"><div class="bar"><span>question18.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>print(&quot;Butterfly Pattern\n&quot;)
+
+N = int(input(&quot;Enter a Limit for Print Butterfly --&quot;))
+
+for i in range(1, N+N):
+
+  for j in range(1, N+N):
+
+    print(&quot;X &quot; if (i&lt;=N and (j&lt;=i or j&gt;=(N+N-i))) or (i &gt; N and (j&lt;=(N-(i-N)) or j&gt;= (N+(i-N)))) else
+&quot; &quot;,end=&quot;&quot;)
+
+  print()</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/29.png" width="317" height="247" loading="lazy" alt="Output of program 18">
+</div>
+</article>
+<article id="p19">
+<h2><span class="num">19</span>Random password generator</h2>
+<p class="question">Write a python program to input a length from user and generate random password
+using user define function.</p>
+<div class="file"><div class="bar"><span>question19.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>import random
+
+def generateRandomPassword(length):
+
+  CA=&quot;ABCDEFGHIJKLMNOPQRSTUVWXYZ&quot;
+
+  SA=&quot;abcdefghijklmnopqrstuvwxyz&quot;
+
+  DG=&quot;0123456789&quot;
+
+  SS=&quot;!@#$%&amp;*_&quot;
+
+  character=CA+SA+DG+SS
+
+  password=&quot;&quot;.join(random.choice(character) for i in range(length))
+
+  return password
+
+length=int(input(&quot;Enter a limit for Password -- &quot;))
+
+print(f&quot;Random Password is -- {generateRandomPassword(length)}&quot;)</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/30.png" width="367" height="75" loading="lazy" alt="Output of program 19">
+</div>
+</article>
+<article id="p20">
+<h2><span class="num">20</span>Binary and hexadecimal converter</h2>
+<p class="question">Write a python program to input a number and find its binary and hexa-
+decimal number. Solve using menu driven programming.</p>
+<div class="file"><div class="bar"><span>question20.py</span><button type="button" class="copy">Copy code</button></div>
+<pre><code>import msvcrt as mv
+import os
+def binaryNumber():
+  os.system(&quot;cls&quot;)
+  print(&quot;Binary Number Converter\n&quot;)
+  T = N = int(input(&quot;Enter a Decimal Number --&quot;))
+  S = &quot;&quot;
+  while N &gt; 0:
+    S = str(N%2) + S
+    N = N // 2
+  print(f&quot;Binary of {T} is -- {S}\n&quot;)
+
+def HexaDecimalNumber():
+  os.system(&quot;cls&quot;)
+  print(&quot;HexaDecimal Number Converter\n&quot;)
+  T = N = int(input(&quot;Enter a Decimal Number --&quot;))
+  S = &quot;&quot;
+  while N &gt; 0:
+    X = N % 16
+    Y = str(X) if X &lt;= 9 else str (chr(55+X))
+    S = Y +S
+    N = N // 16
+  print(f&quot;HexaDecimal of {T} is -- {S}\n&quot;)
+
+def MainModule():
+  os.system(&quot;cls&quot;)
+  print(&quot;Binary and HexaDecimal Number Converter\n&quot;)
+  print(&quot;1. Binary Number Converter&quot;)
+  print(&quot;2. HexaDecimal Number Converter&quot;)
+  print(&quot;3. Exit&quot;)
+  c = mv.getch().decode()
+  if c == &#x27;1&#x27;:
+    binaryNumber()
+  elif c == &#x27;2&#x27;:
+    HexaDecimalNumber()
+  print(&quot;\nDo You Want to Continue .. Press 1 else any key..&quot;)
+  c = mv.getch().decode()
+  if c == &#x27;1&#x27;:
+    MainModule()
+MainModule()</code></pre></div>
+<h3>Output</h3>
+<div class="shots">
+<img src="images/31.png" width="427" height="135" loading="lazy" alt="Output of program 20">
+</div>
+</article>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
