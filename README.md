@@ -2,7 +2,7 @@
 
 A website showing my 20 Python assignments, with the question, code and output for each.
 
-**Live site:** https://srashti0709.github.io/py-project/
+**Live site:** [https://srashti0709.github.io/py-project/](https://github.com/srashti0709/py-project.git)
 
 **Author:** Srashti Shakya, final year BCA student, Dezyne École College, Ajmer
 
